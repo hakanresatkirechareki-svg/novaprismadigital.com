@@ -10,9 +10,12 @@
 <meta property="og:description" content="15 identities. 15 cities. 1 universe. The future of modeling is digital.">
 <meta property="og:url" content="https://novaprismadigital.com">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://drive.google.com/thumbnail?id=18h_vEVFoyR2TMFCEnB_uakPRHt_4KKEM&sz=w1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NOVA PRISMA — Digital Model Collective">
 <meta name="twitter:description" content="15 identities. 15 cities. 1 universe.">
+<meta name="twitter:image" content="https://drive.google.com/thumbnail?id=18h_vEVFoyR2TMFCEnB_uakPRHt_4KKEM&sz=w1200">
+<link rel="canonical" href="https://novaprismadigital.com/">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -479,6 +482,7 @@
     <li><a href="#home">Home</a></li>
     <li><a href="#collective">Collective</a></li>
     <li><a href="#shop">Shop</a></li>
+    <li><a href="collections.html">Collections</a></li>
     <li><a href="#videos">Videos</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#lab">The Lab</a></li>
@@ -1001,7 +1005,7 @@ document.querySelectorAll('.map-dot').forEach(dot => {
   <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,4vw,3rem);color:#E8E0D5;margin-bottom:1rem;">Join the Universe</h2>
   <p style="font-size:0.8rem;line-height:2;color:#8A8278;max-width:480px;margin:0 auto 2.5rem;">New identities, new cities, new drops. Be first to know when Nova Prisma expands.</p>
   <div style="display:flex;gap:0.8rem;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center;">
-    <input id="join-email" type="email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;flex:1;min-width:200px;">
+    <input id="join-email" type="email" aria-label="Your Email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;flex:1;min-width:200px;">
     <button onclick="joinUniverse()" style="background:none;border:1px solid #C9A96E;color:#C9A96E;padding:1rem 2rem;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;white-space:nowrap;" onmouseover="this.style.background='#C9A96E';this.style.color='#0A0A0A'" onmouseout="this.style.background='none';this.style.color='#C9A96E'">Join</button>
   </div>
   <p id="join-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;margin-top:1.5rem;">✦ Your email app should open. Tap send to finish.</p>
@@ -1126,16 +1130,16 @@ function unlockLab() {
   <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,4vw,3rem);color:#E8E0D5;margin-bottom:1rem;">Work With Us</h2>
   <p style="font-size:0.8rem;line-height:2;color:#8A8278;max-width:480px;margin:0 auto 3rem;">Brand collaborations, casting inquiries, press requests and media partnerships. We'd love to hear from you.</p>
   <div style="display:flex;flex-direction:column;gap:1rem;max-width:480px;margin:0 auto;">
-    <input id="contact-name" type="text" placeholder="Your Name" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
-    <input id="contact-email" type="email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
-    <select id="contact-type" style="background:#111;border:1px solid #2A2A2A;color:#8A8278;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
+    <input id="contact-name" type="text" aria-label="Your Name" placeholder="Your Name" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
+    <input id="contact-email" type="email" aria-label="Your Email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
+    <select id="contact-type" aria-label="Type of Inquiry" style="background:#111;border:1px solid #2A2A2A;color:#8A8278;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;">
       <option value="">Type of Inquiry</option>
       <option value="brand">Brand Collaboration</option>
       <option value="casting">Casting</option>
       <option value="press">Press / Media</option>
       <option value="other">Other</option>
     </select>
-    <textarea id="contact-msg" placeholder="Your Message" rows="4" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;resize:none;"></textarea>
+    <textarea id="contact-msg" aria-label="Your Message" placeholder="Your Message" rows="4" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;resize:none;"></textarea>
     <button onclick="sendContact()" style="background:none;border:1px solid #C9A96E;color:#C9A96E;padding:1rem 2rem;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.background='#C9A96E';this.style.color='#0A0A0A'" onmouseout="this.style.background='none';this.style.color='#C9A96E'">Send Message</button>
     <p id="contact-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;">✦ Your email app should open. Tap send to finish.</p>
   </div>
@@ -1158,12 +1162,16 @@ function sendContact() {
   <span class="footer-logo">NOVA PRISMA</span>
   <span class="footer-hq">HQ · Zurich, Switzerland</span>
   <span class="footer-copy">© 2026 Nova Prisma Digital Model Collective</span>
+  <span style="display:flex;gap:1.5rem;margin-top:0.8rem;font-size:0.55rem;letter-spacing:0.2em;text-transform:uppercase;">
+    <a href="privacy.html" style="color:#8A8278;text-decoration:none;">Privacy Policy</a>
+    <a href="terms.html" style="color:#8A8278;text-decoration:none;">Terms &amp; AI Disclosure</a>
+  </span>
 </footer>
 
 <!-- POPUP OVERLAY -->
 <div class="popup-overlay" id="popup">
   <div class="popup-box">
-    <button class="popup-close" onclick="closePopup()">✕</button>
+    <button class="popup-close" aria-label="Close profile" onclick="closePopup()">✕</button>
     <div class="popup-header">
       <img class="popup-photo" id="popup-photo" src="" alt="">
       <div>
@@ -1229,7 +1237,7 @@ function sendContact() {
 
 <script>
 function makeGallery(ids) {
-  return ids.map(id => `<img onclick="openImg('https://drive.google.com/thumbnail?id=${id}&sz=w400')" src="https://drive.google.com/thumbnail?id=${id}&sz=w120" style="width:70px;height:70px;object-fit:cover;object-position:top;border-radius:4px;border:1px solid #2A2A2A;cursor:pointer;">`).join('');
+  return ids.map(id => `<img alt="Nova Prisma gallery preview" onclick="openImg('https://drive.google.com/thumbnail?id=${id}&sz=w400')" src="https://drive.google.com/thumbnail?id=${id}&sz=w120" style="width:70px;height:70px;object-fit:cover;object-position:top;border-radius:4px;border:1px solid #2A2A2A;cursor:pointer;">`).join('');
 }
 
 const characters = [
@@ -1238,7 +1246,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=18h_vEVFoyR2TMFCEnB_uakPRHt_4KKEM&sz=w200",
     bio: "Born under Nordic winter light. Stockholm's streets shaped her, but it's the quiet moments between the cold and the sun that define her. Model, creative, and the soul of the Northern Division.",
     sig: "Ice-blue eyes · Heavy freckles · Golden 'Freya' necklace · FanVue tattoo on left thigh",
-    links: '<a href="https://fanvue.com/freya-hansen" target="_blank" class="popup-link fanvue">FanVue</a><a href="https://www.instagram.com/freya_hansen_fh" target="_blank" class="popup-link">Instagram</a>',
+    links: '<a href="https://fanvue.com/freya-hansen" target="_blank" rel="noopener" class="popup-link fanvue">FanVue</a><a href="https://www.instagram.com/freya_hansen_fh" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1EsFKa9ALztENfCgbqK3NPBmlY8lKwRJr','1zTG0--4YasMMwqBTt-BBLeyUY92_hcnW','1CSQLey0Jb2JZz6macHqWT5w2W0TpUaLp','1ARV0SHWhirYsP2jCrnlGv6ljwnjyoyo1','1no1fJd3AukzTbSyoQYyW5lKPpXVsAQSM','1FgqlXCvaQvBw-Q2Ju4sm3vR1Z_1oUIo5','1YPy9IiQvJo9qrRqBSYZTH7Qqasa-vZXO','1i-fZE7_4qp185-56-BhI0O0FUTVEDy1T','1LfKm1I855xDuzPAjwCu5A79f5P9T4KVZ','1iRWFSFijbesn2TGY97_1Yla6Jj9h7rQ6','1RMWP2FnIZj6p9v3Tejhir4s0e7FBZ_iJ'])
   },
   {
@@ -1395,7 +1403,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- IMAGE VIEWER -->
 <div id="img-viewer" onclick="this.style.display='none'" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.96);z-index:2000;align-items:center;justify-content:center;cursor:zoom-out;">
-  <img id="img-viewer-src" src="" style="max-width:92%;max-height:92%;object-fit:contain;border-radius:4px;">
+  <img id="img-viewer-src" src="" alt="Full size preview" style="max-width:92%;max-height:92%;object-fit:contain;border-radius:4px;">
 </div>
 
 </body>
