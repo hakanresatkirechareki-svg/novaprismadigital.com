@@ -426,6 +426,7 @@
     }
   }
 </style>
+<style>@media (max-width:768px){.nav{flex-wrap:wrap;gap:.8rem;padding-left:1rem;padding-right:1rem}.nav-links{flex-wrap:wrap;justify-content:center;width:100%;row-gap:.5rem}}</style>
 </head>
 <body>
 
@@ -477,6 +478,7 @@
   <ul class="nav-links">
     <li><a href="#home">Home</a></li>
     <li><a href="#collective">Collective</a></li>
+    <li><a href="#shop">Shop</a></li>
     <li><a href="#videos">Videos</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#lab">The Lab</a></li>
@@ -659,6 +661,49 @@ document.querySelectorAll('.map-dot').forEach(dot => {
 </script>
 
 <!-- ROSTER -->
+<!-- SHOP -->
+<style>
+  .shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;}
+  .shop-card{display:flex;flex-direction:column;align-items:center;gap:.8rem;padding:2.2rem 1rem;background:#0D0D0D;border:1px solid #1A1A1A;text-decoration:none;}
+  .shop-card:hover{border-color:#C9A96E;}
+  .shop-name{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:#E8E0D5;}
+  .shop-vol{font-size:.55rem;letter-spacing:.3em;color:#8A8278;}
+  .shop-price{color:#C9A96E;font-size:1rem;}
+  .shop-buy{font-size:.55rem;letter-spacing:.25em;text-transform:uppercase;color:#C9A96E;border:1px solid #C9A96E;padding:.8rem 1rem;margin-top:auto;}
+</style>
+<section id="shop" style="padding:6rem 2rem;max-width:1100px;margin:0 auto;text-align:center;">
+  <p class="section-label">Digital Collections</p>
+  <h2 class="section-title" style="margin-bottom:2.5rem;">Shop</h2>
+  <div class="shop-grid">
+    <a class="shop-card" href="https://prismadigital3.gumroad.com/l/zxxda" target="_blank" rel="noopener noreferrer">
+      <span class="shop-name">Walk Collection</span>
+      <span class="shop-vol">Vol.01</span>
+      <span class="shop-price">$7.99</span>
+      <span class="shop-buy">Shop on Gumroad</span>
+    </a>
+    <a class="shop-card" href="https://prismadigital3.gumroad.com/l/nafcw" target="_blank" rel="noopener noreferrer">
+      <span class="shop-name">Pool Collection</span>
+      <span class="shop-vol">Vol.01</span>
+      <span class="shop-price">$9.99</span>
+      <span class="shop-buy">Shop on Gumroad</span>
+    </a>
+    <a class="shop-card" href="https://prismadigital3.gumroad.com/l/pcljgwm" target="_blank" rel="noopener noreferrer">
+      <span class="shop-name">Wake Up Collection</span>
+      <span class="shop-vol">Vol.01</span>
+      <span class="shop-price">$5.99</span>
+      <span class="shop-buy">Shop on Gumroad</span>
+    </a>
+    <a class="shop-card" href="https://prismadigital3.gumroad.com/l/uvyvre" target="_blank" rel="noopener noreferrer">
+      <span class="shop-name">Coffee Ritual Collection</span>
+      <span class="shop-vol">Vol.01</span>
+      <span class="shop-price">$5.99</span>
+      <span class="shop-buy">Shop on Gumroad</span>
+    </a>
+  </div>
+</section>
+
+<div class="full-divider"></div>
+
 <div class="roster-section" id="collective">
   <div class="roster-header">
     <p class="section-label">The Files Are Open</p>
@@ -959,15 +1004,15 @@ document.querySelectorAll('.map-dot').forEach(dot => {
     <input id="join-email" type="email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;flex:1;min-width:200px;">
     <button onclick="joinUniverse()" style="background:none;border:1px solid #C9A96E;color:#C9A96E;padding:1rem 2rem;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;white-space:nowrap;" onmouseover="this.style.background='#C9A96E';this.style.color='#0A0A0A'" onmouseout="this.style.background='none';this.style.color='#C9A96E'">Join</button>
   </div>
-  <p id="join-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;margin-top:1.5rem;">✦ Welcome to the universe.</p>
+  <p id="join-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;margin-top:1.5rem;">✦ Your email app should open. Tap send to finish.</p>
 </section>
 
 <script>
 function joinUniverse() {
   const email = document.getElementById('join-email').value;
   if (!email || !email.includes('@')) return;
+  window.location.href = 'mailto:novaprismadigital@gmail.com?subject=' + encodeURIComponent('Join the Universe') + '&body=' + encodeURIComponent('Please add me to your list: ' + email);
   document.getElementById('join-confirm').style.display = 'block';
-  document.getElementById('join-email').value = '';
 }
 </script>
 
@@ -1092,7 +1137,7 @@ function unlockLab() {
     </select>
     <textarea id="contact-msg" placeholder="Your Message" rows="4" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;width:100%;resize:none;"></textarea>
     <button onclick="sendContact()" style="background:none;border:1px solid #C9A96E;color:#C9A96E;padding:1rem 2rem;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.background='#C9A96E';this.style.color='#0A0A0A'" onmouseout="this.style.background='none';this.style.color='#C9A96E'">Send Message</button>
-    <p id="contact-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;">✦ Message sent. We'll be in touch.</p>
+    <p id="contact-confirm" style="display:none;color:#C9A96E;font-size:0.7rem;letter-spacing:0.2em;">✦ Your email app should open. Tap send to finish.</p>
   </div>
 </section>
 
@@ -1102,11 +1147,9 @@ function sendContact() {
   const email = document.getElementById('contact-email').value;
   const msg = document.getElementById('contact-msg').value;
   if (!name || !email || !msg) { alert('Please fill in all fields.'); return; }
+  const type = document.getElementById('contact-type').value || 'other';
+  window.location.href = 'mailto:novaprismadigital@gmail.com?subject=' + encodeURIComponent('Inquiry: ' + type) + '&body=' + encodeURIComponent(msg + '\n\n' + name + '\n' + email);
   document.getElementById('contact-confirm').style.display = 'block';
-  document.getElementById('contact-name').value = '';
-  document.getElementById('contact-email').value = '';
-  document.getElementById('contact-msg').value = '';
-  document.getElementById('contact-type').value = '';
 }
 </script>
 
@@ -1203,7 +1246,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=126XQ9ut-0bZuJdOhi8yy3pTJXBdhLzQr&sz=w200",
     bio: "Moroccan blood, Italian soul. Milan's runways and Rome's piazzas run through her veins equally. She moves through the world like she owns every room she walks into.",
     sig: "Green-hazel eyes · Gold 'Samira' necklace · 'Henrik' tattoo on right thigh",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1-1xQVUmAPcJcMvdCUMqi7V3rwfwHUc2S','1Tvkiirxv46KsApausDZOnwF6NVjFfcBw','1qFWD9LhHHqleZIkeIvMhzjv6rxm0Ilca','1U0XIv7Fhvb_yTl2zcLIEVJny8zrXUuyO','1X8ro9sF9R-lRtTiBCJy6ndIdJmOZEu92','1whJIn2FJLS7a9qO15rLV23EOUoEeg0fC'])
   },
   {
@@ -1211,7 +1254,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1qFzawmKHdyuandO1jCQWsCSu1SRYlUsc&sz=w200",
     bio: "Cold eyes. Warm danger. Zero explanations. Moscow winters made her fearless, and she never forgot it. She doesn't need to speak — the room already knows she's arrived.",
     sig: "Short platinum blonde hair · Ice grey eyes · Silver 'Mila' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1Cg0-CLA-w9xE8e5wsgtSBBo8PpP6n-eA','1kh9gL8_m4-fuRx7M_gVJj3luC7B6VgTN','1G6yfkESOorYOqYw40PAi9Tpiy1kY1RcI','1UcB75S_q5Fth6lFvnpfYYsS_pGBDN2uq','10ANFawRBuP_st0xpLIme_g4v8mRFmymW','1_MxG8quo7pJcWivPYxvZJVlG8ZxDhv8E'])
   },
   {
@@ -1219,7 +1262,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1C8wjG0IK4tU4nUMvewVnuoyjf-YFxz9G&sz=w200",
     bio: "She was born under the sun and never left. Barcelona nights and Lisbon mornings — Selen lives where the light is warmest. Iberian fire in every step.",
     sig: "Warm amber eyes · Sun-kissed skin · Gold 'Selen' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['16PYSh5dFXkeW7vXWIjFRCXDZ2PmWxzBT','1-VyxtlDJytQlXrptXIDuwuqDEw83cxXh','1druCJtKr5rlRkbICE32AB0ahm9l9E96f','1I-s3tKSycIGEsdQftl31YOaEVsFX453Q','1mAUS8YIY74vb0J00fIfd0cHpjzzws299','1ubGEIEV_oQyupHr2daylBdyIap7-w_04'])
   },
   {
@@ -1227,7 +1270,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1Xa0xKRtDcy-lykQfHPvE3t4sT36EjYvx&sz=w200",
     bio: "She looks through you, not at you. LA raised her, but she belongs to no city and no one. Vacant and untouchable — exactly how she wants it.",
     sig: "Shoulder-length dark chestnut hair · Vacant distant gaze · Gold 'Li Mei' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1j6aAoe_2sJINb43AL6_jL3zjSCp0NINi','1RGpBZUuHvRsdQQb_rLJR8uCNr4ZaIK6w','10Ixc42698MENDQzMqfLN_fSueOLlMmS0','1YP4Ib_L2QrGy_58s0CgcU5yJyo35KT25','1xJbxMcyFCT7A5wE-RSltS7dLsNc-JR5J','1ewUgqM7lOzN9aBzKyCrjqdA-ZuwlXz66'])
   },
   {
@@ -1235,7 +1278,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1mAJ1A6VgEClu1fMDuOuzUSLMdWou3w1N&sz=w200",
     bio: "Five-star everything. Always. Tokyo luxury is her language, and she speaks it fluently. Yumi turns hotel lobbies into runways and city streets into editorials.",
     sig: "Caramel balayage hair · Almond dark eyes · Gold 'Yumi' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1NA1-h3WMOGODT7s9-XylH7DmudbrpWsy','1PhaV7wFXCUXHuvuSgPF1iaXfVnoXYd1x','10soMQG0YOO0JiWOzhg3yBhvTc3IG5HUp','1w7ISOJFDFyhROTyswCn6DwLQ-a8CVD6-','16D468A4YxTFs4vQF-zuK6Q4KbJ7ng9AY'])
   },
   {
@@ -1243,7 +1286,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1-PreV-mQrxLO0mrieU_rIDM0yeXTdXe3&sz=w200",
     bio: "Designed by Lagos. Refined by London. Owned by nobody. Zara moves between two worlds with the ease of someone who built both of them herself.",
     sig: "Braided dark hair with gold accessories · Signature athletic legs · Gold 'Zara' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1LeYTYavgGmzkFMtUtAGtx3XuY6uBUzRU','1uI8_40eKos6C_dHyF1YNF6scX_x48TLc','1D8FLXONQr4Hzi5VkuEDueo_-pzzZKSZm','1XtTLbisHFKnaQI0J8zrb0U8ZOf8_JPTZ','1_unMVfU8DyVKdXVDmkGqCjEreLH_45jb','1ZURKsnY7rI4yfH9SlBrlCcnBCUZ2uxHy'])
   },
   {
@@ -1251,7 +1294,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1bh7tbKAShPhvFcv2sxbNIJbhpkLWkRkN&sz=w200",
     bio: "She shoots the world before the world can shoot her. Copenhagen's raw Nordic energy lives in every frame she captures. Indy sees what others miss.",
     sig: "Short platinum blonde androgynous hair · Nose ring · Silver 'Indy' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1YN0sEOg2IY1-1fjJYY0TSNz_khZQjG2s','1rVKVM4nwWt7OkopQz6aFl6Elnmi_fBia','1yhJ474NRYulsrcx4YlRkwsWbT_7YHE0-','1Y1vmZXBNwx7jEPngK75W_QVy_Heys_Ft','1_An7OLtRqivRGKURco1bxnK0iDpfl471','1SRMd2OkNooavOZaxwhsGsFoZGGDF3SKS'])
   },
   {
@@ -1259,7 +1302,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1TwaOOeniX7_OP_cG8bnmBFe7COaRQZ5e&sz=w200",
     bio: "Dubai raised her. Art freed her. Aisha creates at the intersection of tradition and rebellion, building worlds from pixels and light. حُرّية — freedom — is her compass.",
     sig: "Long wavy jet black hair · Nose piercing · Arabic 'حُرّية' tattoo · Gold 'Aisha' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['11z2ZH5c1mbMF4p3tG36IISZNCJr9K_T2','17lH6_eb3lDcWIQQ_uBZHRDb0V1p3B-Kl','1SiTOybK57fnYFbCmYN4G2JZRSOcwqmSn','1j03pVhffe_UklfffQyXIBbtjo6OhGgov','1LOJbwwVPgiIMrmYvgQVPj90AB56XZAg_','1_kOivtQ4AIGVreCVkO4kAqbaeIDVoee4'])
   },
   {
@@ -1267,7 +1310,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1q-FCPBaFdL60Z7_pSx-adFjwCylqskj1&sz=w200",
     bio: "Platinum hair. Ice green eyes. No mercy. Montreal's French edge meets Canadian cold in Chloé — sharp, precise, and always three steps ahead.",
     sig: "Long platinum blonde hair · Ice green eyes · Gold 'Chloé' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1MxyCHpimqbmcC3T53aBfwOShiZCYx5ie','1_CtjA6O_-TowLNtIFVpmiyRcMun2LPoA','12hJxy39fSZPaHrnrEcRDNAlLEYv0tZBi','1jyx77VLHfQph6e1jwNZ-m4J0F7CZUVJ0','1SY4BUOxcwuVvh7JPtLnZJ3o2pO2RkAiF','1oaRhNs_Urx3SU2CWkVAb-aDQO0O9rSae'])
   },
   {
@@ -1275,7 +1318,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1o1OFVr2SceUXvAmvJx9mDfUBATohbcAu&sz=w200",
     bio: "190cm of pure instinct. Former volleyball player turned creative force. Havana runs in her blood and the panther on her shoulder never sleeps.",
     sig: "Short wild platinum hair · Panther tattoo on right shoulder · Gold 'Sofia' necklace · 190cm",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['18_syDk6xZkygbT_5KiV9jgpfvWffYzfS','1iNuS5FazhCZ1bJH1wm03D5hFEP8JDXTI','1I6P0k22QzEiepQhPHMvOBu-mtDYYvj3W','1gHsI0z-EGCPnUQI9UrGm2zo8TASjWTzq','1byuDmCBqTVtu3nkvzQw3gb31ecyTI9vH'])
   },
   {
@@ -1283,7 +1326,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1T5uBkgPRbi0v6bI2uhESIAjfCqlkV1lZ&sz=w200",
     bio: "She dances like nobody's watching. She knows they all are. Kyiv shaped her strength, and 'Воля' — freedom — is tattooed on her soul.",
     sig: "Ice blonde bob · Ice blue eyes · 'Воля' tattoo on forearm · Silver 'Stas' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1DBGTeH8sty-wJ_3VDb-UemckPOwTwCpo','1sfjeHsfXRLyFzLarMiN9av2cZHqeXa0g','13A0y3Y62B1o-wRsWIyLHfhlV1-6VdlcR','1YgeGCM7O-CJyzVdGrLd7fAPZjWY99BPx','1K5VkUyhwG9uJyGroOxASGifAJQ_cYk3n','17JnomQYEWbSb7z10ehJ-ixlMunzLUhra'])
   },
   {
@@ -1291,7 +1334,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1EWtNN21_5jLCM3FUt8Q_15DGRCEs7Kuk&sz=w200",
     bio: "Raised by vineyards. Forged by the Atlantic wind. Elsa carries Cape Town's wild beauty everywhere she goes — 'Sterk' means strong, and she lives it every day.",
     sig: "Auburn-blonde wild hair · Emerald green eyes · 'Sterk' tattoo on wrist · Gold 'Elsa' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1srxYiQIKlQmSeimqsXdizZstakCyjJ4T','1WjFZZ8R6KZNxHL-7d2HZxrxJqUH-3aQo','1MeJflvTJIinaz0-Y99Ez7d8M59KN9naS','1a4_cm4Az9QYDa2apGj_3c4yTveoQ1kX_','14JZN1NaWt95C1P95d8JZOtVufAysqlwm','10YfW5DGEQZm1Lw6DYOB6t3WyNVoTnD8J'])
   },
   {
@@ -1299,7 +1342,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1n9Pi9NiN4TPDTE116x-B-UWErcQa10VU&sz=w200",
     bio: "She drops the beat at 2AM and the crowd never recovers. Seoul's neon lights are her natural habitat. Porcelain face, electric soul — Ji-Yoon never sleeps.",
     sig: "Long jet black hair · Crescent moon tattoo behind left ear · Gold 'Ji-Yoon' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1fz3P_53hJRrAlbrSUHmduOU5fKFF0xS5','1xyyaR_dl_1uggpJgwicnKhDtZr06cU8c','17vKmZTWTUOASCJJsKqnYB79oFkjhN93d','1wHuyIISgTPZ4hD2AzghMGP7BrMPJGqwe','1hqinMi5voOfaDpkB119XYpQeZTBnD8I8'])
   },
   {
@@ -1307,7 +1350,7 @@ const characters = [
     photo: "https://drive.google.com/thumbnail?id=1vbI3Qkva8lSvU0xFabUFPJVlnIxB0az0&sz=w200",
     bio: "She found stillness. She made it look like power. Mumbai's energy flows through her yoga practice and her lens equally. Grace that commands every room.",
     sig: "Long black hair · Bindi · Lotus tattoo on wrist · Ruby 'Priya' necklace",
-    links: '<a href="#" class="popup-link">Instagram</a>',
+    links: '<a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener" class="popup-link">Instagram</a>',
     gallery: makeGallery(['1nQyiGbSYSkjIpUhWUK1wPI0rJLJurgmc','1PSmK0Kh6qk90O_SAoBC8UmOTT-PhGXX-','1ERJvTP-VOgfvFePOGUa_cfn32BDmDSjb','1GSgmnhsGoBFhLKfnd46uaolsun88desZ','14TvwUj5BJBlk9PRKrHxX8ZV9WoiN8Trw','1OXU4Ez1b3XLDC-STfWfjVm8ucHvPSzQw'])
   }
 ];
