@@ -3,10 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FILE NO.15 — Priya Sharma | Nova Prisma Digital</title>
-<meta name="description" content="Priya Sharma. Mumbai, India. Yoga Instructor & Creative · Global Division. FILE NO.15 — Nova Prisma Digital Model Collective.">
-<meta property="og:title" content="FILE NO.15 — Priya Sharma | Nova Prisma">
-<meta property="og:url" content="https://novaprismadigital.com/priya-sharma">
+<title>FILE NO.15 — Rüya Demir | Nova Prisma Digital</title>
+<meta name="description" content="Rüya Demir. Amsterdam, Netherlands. Model & Creative · European Division. FILE NO.15 — Nova Prisma Digital Model Collective.">
+<meta property="og:title" content="FILE NO.15 — Rüya Demir | Nova Prisma">
+<meta property="og:url" content="https://novaprismadigital.com/ruya-demir.html">
+<link rel="canonical" href="https://novaprismadigital.com/ruya-demir.html">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -18,9 +19,9 @@
   .nav-back { font-size: 0.55rem; letter-spacing: 0.3em; color: var(--muted); text-decoration: none; text-transform: uppercase; transition: color 0.2s; }
   .nav-back:hover { color: var(--gold); }
   .file-hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 80px; }
-  .file-hero-left { position: relative; overflow: hidden; }
-  .file-hero-left img { width: 100%; height: 100%; object-fit: cover; object-position: top; filter: grayscale(15%); }
-  .file-hero-left::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to right, transparent 70%, #0A0A0A 100%); }
+  .file-hero-left { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at center, #1A1610 0%, #0A0A0A 75%); }
+  .monogram { font-family: 'Cormorant Garamond', serif; font-size: clamp(6rem, 16vw, 12rem); font-weight: 300; letter-spacing: 0.15em; color: var(--gold); opacity: 0.85; border: 1px solid rgba(201,169,110,0.35); padding: 2rem 3rem; text-align: center; }
+  .monogram span { display: block; font-family: 'Montserrat', sans-serif; font-size: 0.55rem; letter-spacing: 0.35em; text-transform: uppercase; color: var(--muted); margin-top: 1rem; }
   .file-hero-right { display: flex; flex-direction: column; justify-content: center; padding: 4rem 4rem 4rem 3rem; }
   .file-number { font-size: 0.5rem; letter-spacing: 0.4em; color: var(--gold); text-transform: uppercase; font-family: 'Montserrat', sans-serif; margin-bottom: 1.2rem; }
   .file-name { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 300; line-height: 1; color: var(--text); margin-bottom: 0.8rem; }
@@ -33,14 +34,11 @@
   .file-links { display: flex; gap: 0.8rem; flex-wrap: wrap; }
   .file-link { display: inline-block; padding: 0.6rem 1.5rem; border: 1px solid var(--mid); color: var(--muted); text-decoration: none; font-size: 0.5rem; letter-spacing: 0.3em; text-transform: uppercase; transition: all 0.2s; }
   .file-link:hover { border-color: var(--gold); color: var(--gold); }
-  .file-link.primary { border-color: var(--gold); color: var(--gold); }
   .full-divider { width: 100%; height: 1px; background: linear-gradient(to right, transparent, #2A2A2A 20%, #2A2A2A 80%, transparent); }
   .gallery-section { padding: 6rem 4rem; max-width: 1400px; margin: 0 auto; }
   .section-label { font-size: 0.45rem; letter-spacing: 0.4em; color: var(--gold); text-transform: uppercase; margin-bottom: 1rem; }
-  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: var(--text); margin-bottom: 3rem; }
-  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2px; }
-  .gallery-grid img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; filter: grayscale(10%); transition: filter 0.3s, transform 0.3s; cursor: pointer; }
-  .gallery-grid img:hover { filter: grayscale(0%); transform: scale(1.01); }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: var(--text); margin-bottom: 1.5rem; }
+  .gallery-note { font-size: 0.78rem; color: var(--muted); letter-spacing: 0.08em; }
   .identity-section { padding: 6rem 4rem; background: #0D0D0D; }
   .identity-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; }
   .identity-label { font-size: 0.45rem; letter-spacing: 0.4em; color: var(--gold); text-transform: uppercase; margin-bottom: 1rem; }
@@ -54,19 +52,12 @@
   footer { padding: 2rem 4rem; border-top: 1px solid #1A1A1A; display: flex; align-items: center; justify-content: space-between; }
   .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 0.8rem; letter-spacing: 0.3em; color: var(--muted); }
   .footer-copy { font-size: 0.45rem; letter-spacing: 0.2em; color: #3A3A3A; }
-  .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 999; align-items: center; justify-content: center; }
-  .lightbox.active { display: flex; }
-  .lightbox img { max-height: 90vh; max-width: 90vw; object-fit: contain; }
-  .lightbox-close { position: absolute; top: 2rem; right: 2rem; background: none; border: none; color: var(--muted); font-size: 1.5rem; cursor: pointer; transition: color 0.2s; }
-  .lightbox-close:hover { color: var(--gold); }
   @media (max-width: 768px) {
     nav { padding: 1.2rem 1.5rem; }
     .file-hero { grid-template-columns: 1fr; min-height: auto; }
-    .file-hero-left { height: 60vh; }
-    .file-hero-left::after { background: linear-gradient(to bottom, transparent 60%, #0A0A0A 100%); }
+    .file-hero-left { height: 50vh; }
     .file-hero-right { padding: 2.5rem 1.5rem; }
     .gallery-section { padding: 4rem 1.5rem; }
-    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
     .identity-section { padding: 4rem 1.5rem; }
     .identity-inner { grid-template-columns: 1fr; gap: 2rem; }
     .cta-section { padding: 4rem 1.5rem; }
@@ -81,25 +72,28 @@
 </nav>
 <section class="file-hero">
   <div class="file-hero-left">
-    <img src="https://drive.google.com/thumbnail?id=1vbI3Qkva8lSvU0xFabUFPJVlnIxB0az0&sz=w800" alt="Priya Sharma">
+    <div class="monogram">RD<span>Archive Updating</span></div>
   </div>
   <div class="file-hero-right">
     <div class="file-number">FILE NO.15</div>
-    <h1 class="file-name">Priya Sharma</h1>
-    <div class="file-city">📍 Mumbai, India</div>
-    <div class="file-role">Yoga Instructor & Creative · Global Division</div>
+    <h1 class="file-name">Rüya Demir</h1>
+    <div class="file-city">📍 Amsterdam, Netherlands</div>
+    <div class="file-role">Model &amp; Creative · European Division</div>
     <div class="file-divider"></div>
-    <p class="file-bio">She found stillness. She made it look like power. Mumbai's energy flows through her yoga practice and her lens equally. Grace that commands every room.</p>
+    <p class="file-bio">Soft morning light across Amsterdam canals, warm quiet confidence, and an effortless edge. Rüya moves between sunlit cafés and late-night interiors without ever trying to be noticed — yet every room turns.</p>
     <div class="file-sig-label">Signature</div>
-    <div class="file-sig">Long black hair · Bindi · Lotus tattoo on wrist · Ruby 'Priya' necklace</div>
-    <div class="file-links"><a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener noreferrer" class="file-link">Instagram</a><a href="https://novaprismadigital.com" class="file-link">Nova Prisma</a></div>
+    <div class="file-sig">Honey-blonde messy updo with darker roots · Light blue-green eyes · Prominent freckles · Thin necklace with small blue butterfly pendant</div>
+    <div class="file-links">
+      <a href="https://www.instagram.com/nova_collective_prisma" target="_blank" rel="noopener noreferrer" class="file-link">Instagram</a>
+      <a href="https://novaprismadigital.com" class="file-link">Nova Prisma</a>
+    </div>
   </div>
 </section>
 <div class="full-divider"></div>
 <section class="identity-section">
   <div class="identity-inner">
-    <div><div class="identity-label">Origin</div><div class="identity-value">Mumbai, India<br>Global Division — Nova Prisma HQ Zurich</div></div>
-    <div><div class="identity-label">Specialization</div><div class="identity-value">Editorial · Commercial<br>Campaign · Walk</div></div>
+    <div><div class="identity-label">Origin</div><div class="identity-value">Amsterdam, Netherlands<br>European Division — Nova Prisma HQ Zurich</div></div>
+    <div><div class="identity-label">Specialization</div><div class="identity-value">Editorial · Commercial<br>Campaign · Lifestyle</div></div>
     <div><div class="identity-label">File Status</div><div class="identity-value">Active · Available for Collaboration</div></div>
     <div><div class="identity-label">Collective</div><div class="identity-value">Nova Prisma Digital<br>Est. 2026 · Zurich, Switzerland</div></div>
   </div>
@@ -108,7 +102,7 @@
 <section class="gallery-section">
   <div class="section-label">Nova Prisma Digital · FILE NO.15</div>
   <h2 class="section-title">Daily Life</h2>
-  <div class="gallery-grid" id="gallery"></div>
+  <p class="gallery-note">Portrait archive for Rüya Demir is being updated. Add Google Drive image IDs in this file once uploaded.</p>
 </section>
 <div class="full-divider"></div>
 <section class="cta-section">
@@ -121,24 +115,5 @@
   <div class="footer-logo">Nova Prisma Digital · Zurich, Switzerland</div>
   <div class="footer-copy">© 2026 Nova Prisma Digital Model Collective. All rights reserved.</div>
 </footer>
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
-  <img id="lightbox-img" src="" alt="">
-</div>
-<script>
-  const galleryIds = ["1nQyiGbSYSkjIpUhWUK1wPI0rJLJurgmc", "1PSmK0Kh6qk90O_SAoBC8UmOTT-PhGXX-", "1ERJvTP-VOgfvFePOGUa_cfn32BDmDSjb", "1GSgmnhsGoBFhLKfnd46uaolsun88desZ", "14TvwUj5BJBlk9PRKrHxX8ZV9WoiN8Trw", "1OXU4Ez1b3XLDC-STfWfjVm8ucHvPSzQw"];
-  const grid = document.getElementById('gallery');
-  galleryIds.forEach(id => {
-    const img = document.createElement('img');
-    img.src = `https://drive.google.com/thumbnail?id=${id}&sz=w600`;
-    img.alt = 'Priya Sharma';
-    img.loading = 'lazy';
-    img.onclick = () => openLightbox(img.src.replace('w600','w1200'));
-    grid.appendChild(img);
-  });
-  function openLightbox(src) { document.getElementById('lightbox-img').src = src; document.getElementById('lightbox').classList.add('active'); }
-  function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
-  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeLightbox(); });
-</script>
 </body>
 </html>
