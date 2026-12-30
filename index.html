@@ -521,6 +521,48 @@
 
 <div class="full-divider"></div>
 
+<!-- THIS WEEK (powered by this-week.json) -->
+<section id="this-week" style="padding:6rem 2rem;max-width:1100px;margin:0 auto;">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:3rem;align-items:center;background:#0D0D0D;border:1px solid #2A2A2A;padding:2.5rem;">
+    <div style="position:relative;overflow:hidden;border:1px solid rgba(201,169,110,0.28);background:#111;">
+      <img id="tw-image" src="https://drive.google.com/thumbnail?id=126XQ9ut-0bZuJdOhi8yy3pTJXBdhLzQr&sz=w800" alt="Samira Ricci — This Week" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top;display:block;">
+    </div>
+    <div style="text-align:left;">
+      <p id="tw-eyebrow" style="font-size:0.55rem;letter-spacing:0.4em;text-transform:uppercase;color:#C9A96E;margin-bottom:0.8rem;">This Week · Week 01</p>
+      <h2 id="tw-character" style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(2rem,4vw,3.2rem);color:#E8E0D5;line-height:1.05;margin-bottom:0.4rem;">Samira Ricci</h2>
+      <p id="tw-city" style="font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:#8A8278;margin-bottom:1.5rem;">Milan, Italy</p>
+      <div style="width:40px;height:1px;background:#C9A96E;margin-bottom:1.5rem;"></div>
+      <h3 id="tw-title" style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.5rem;color:#E8D5B0;margin-bottom:0.6rem;">Walk Collection Vol.01</h3>
+      <p id="tw-desc" style="font-size:0.8rem;line-height:1.9;color:#8A8278;margin-bottom:1.8rem;">Moroccan blood, Italian soul. Milan's runways and quiet golden mornings — explore Samira's featured digital collection and weekly drop.</p>
+      <p id="tw-price" style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:#C9A96E;margin-bottom:1.8rem;">$7.99</p>
+      <div style="display:flex;gap:0.8rem;flex-wrap:wrap;">
+        <a id="tw-buy" href="https://prismadigital3.gumroad.com/l/zxxda" target="_blank" rel="noopener" style="display:inline-block;padding:0.9rem 2rem;border:1px solid #C9A96E;background:#C9A96E;color:#0A0A0A;text-decoration:none;font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;font-weight:500;">Get This Week's Set</a>
+        <a id="tw-video" href="https://www.tiktok.com/@nova_collective_prisma/video/7651567471052229904" target="_blank" rel="noopener" style="display:inline-block;padding:0.9rem 1.5rem;border:1px solid #2A2A2A;color:#E8E0D5;text-decoration:none;font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;">Watch Video</a>
+        <a id="tw-profile" href="samira-ricci.html" style="display:inline-block;padding:0.9rem 1.5rem;border:1px solid #2A2A2A;color:#8A8278;text-decoration:none;font-size:0.6rem;letter-spacing:0.25em;text-transform:uppercase;">View File →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+fetch('this-week.json', { cache: 'no-cache' })
+  .then(r => r.ok ? r.json() : null)
+  .then(d => {
+    if (!d) return;
+    if (d.image) { const img = document.getElementById('tw-image'); img.src = d.image; img.alt = (d.character || 'Nova Prisma') + ' — This Week'; }
+    if (d.week) document.getElementById('tw-eyebrow').textContent = 'This Week · ' + d.week;
+    if (d.character) document.getElementById('tw-character').textContent = d.character;
+    if (d.city) document.getElementById('tw-city').textContent = d.city;
+    if (d.title) document.getElementById('tw-title').textContent = d.title;
+    if (d.description) document.getElementById('tw-desc').textContent = d.description;
+    if (d.price) document.getElementById('tw-price').textContent = d.price;
+    if (d.buyUrl) document.getElementById('tw-buy').href = d.buyUrl;
+    if (d.buttonText) document.getElementById('tw-buy').textContent = d.buttonText;
+    if (d.videoUrl) { const v = document.getElementById('tw-video'); v.href = d.videoUrl; v.style.display = 'inline-block'; }
+    if (d.profileUrl) document.getElementById('tw-profile').href = d.profileUrl;
+  })
+  .catch(() => {});
+</script>
 
 <div class="full-divider"></div>
 
@@ -1002,7 +1044,10 @@ document.querySelectorAll('.map-dot').forEach(dot => {
 <section id="join" style="padding:6rem 2rem;max-width:700px;margin:0 auto;text-align:center;">
   <p style="font-size:0.55rem;letter-spacing:0.4em;text-transform:uppercase;color:#C9A96E;margin-bottom:1rem;">Stay Connected</p>
   <h2 style="font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.8rem,4vw,3rem);color:#E8E0D5;margin-bottom:1rem;">Join the Universe</h2>
-  <p style="font-size:0.8rem;line-height:2;color:#8A8278;max-width:480px;margin:0 auto 2.5rem;">New identities, new cities, new drops. Be first to know when Nova Prisma expands.</p>
+  <p style="font-size:0.8rem;line-height:2;color:#8A8278;max-width:480px;margin:0 auto 2rem;">New identities, new cities, new drops. Follow on Gumroad for instant release alerts — or send us your email below.</p>
+  <div style="margin-bottom:2rem;">
+    <a href="https://prismadigital3.gumroad.com/follow" target="_blank" rel="noopener" style="display:inline-block;padding:0.95rem 2.2rem;border:1px solid #C9A96E;background:#C9A96E;color:#0A0A0A;text-decoration:none;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;font-weight:500;">Follow on Gumroad for New Drops</a>
+  </div>
   <div style="display:flex;gap:0.8rem;max-width:460px;margin:0 auto;flex-wrap:wrap;justify-content:center;">
     <input id="join-email" type="email" aria-label="Your Email" placeholder="Your Email" style="background:#111;border:1px solid #2A2A2A;color:#E8E0D5;padding:1rem 1.2rem;font-family:'Montserrat',sans-serif;font-size:0.75rem;letter-spacing:0.1em;outline:none;flex:1;min-width:200px;">
     <button onclick="joinUniverse()" style="background:none;border:1px solid #C9A96E;color:#C9A96E;padding:1rem 2rem;font-family:'Montserrat',sans-serif;font-size:0.6rem;letter-spacing:0.3em;text-transform:uppercase;cursor:pointer;transition:all 0.2s;white-space:nowrap;" onmouseover="this.style.background='#C9A96E';this.style.color='#0A0A0A'" onmouseout="this.style.background='none';this.style.color='#C9A96E'">Join</button>
